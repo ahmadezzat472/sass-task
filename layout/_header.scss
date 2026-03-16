@@ -1,0 +1,29 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+.hero {
+  background-color: v.$white;
+  padding: v.$spacing-xl v.$spacing-md;
+  text-align: center;
+
+  @include m.flex-column-center;
+
+  &__title {
+    font-size: v.$font-size-hero;
+    font-weight: 700;
+    color: v.$text-dark;
+    max-width: 600px;
+    margin-bottom: v.$spacing-sm;
+
+    span {
+      color: v.$primary-color;
+    }
+  }
+
+  &__subtitle {
+    font-size: v.$font-size-lg;
+    color: v.$text-muted;
+    max-width: 520px;
+    line-height: 1.7;
+  }
+}

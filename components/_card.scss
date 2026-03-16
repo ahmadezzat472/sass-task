@@ -1,0 +1,33 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+.service-card {
+  @include m.card-base;
+
+  &__icon {
+    @include m.icon-circle(56px);
+
+    svg {
+      width: 26px;
+      height: 26px;
+      stroke: v.$primary-color;
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  }
+
+  &__title {
+    font-size: v.$font-size-xl;
+    font-weight: 600;
+    color: v.$text-dark;
+    margin-bottom: v.$spacing-xs;
+  }
+
+  &__desc {
+    font-size: v.$font-size-sm;
+    color: v.$text-muted;
+    line-height: 1.65;
+  }
+}

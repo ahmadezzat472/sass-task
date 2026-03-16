@@ -1,0 +1,15 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+.services {
+  padding: v.$spacing-xl v.$spacing-md;
+  background-color: v.$bg-light;
+
+  &__wrapper {
+    @include m.container;
+  }
+
+  &__grid {
+    @include m.responsive-grid(v.$grid-cols, v.$grid-gap);
+  }
+}

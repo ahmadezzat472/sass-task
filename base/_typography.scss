@@ -1,0 +1,28 @@
+@use "../abstracts/variables" as v;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: v.$font-family;
+  font-size: v.$font-size-base;
+  color: v.$text-dark;
+  background-color: v.$bg-light;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  color: v.$text-dark;
+}
+
+p {
+  color: v.$text-muted;
+}

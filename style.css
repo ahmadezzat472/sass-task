@@ -1,0 +1,123 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  color: #1a1a2e;
+  background-color: #f8faff;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  color: #1a1a2e;
+}
+
+p {
+  color: #6b7280;
+}
+
+.hero {
+  background-color: #ffffff;
+  padding: 4rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.hero__title {
+  font-size: 2.75rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  max-width: 600px;
+  margin-bottom: 1rem;
+}
+.hero__title span {
+  color: #1a73e8;
+}
+.hero__subtitle {
+  font-size: 1.125rem;
+  color: #6b7280;
+  max-width: 520px;
+  line-height: 1.7;
+}
+
+.service-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  padding: 2.5rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(26, 115, 232, 0.15);
+}
+.service-card__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #e8f0fe;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.service-card__icon svg {
+  width: 26px;
+  height: 26px;
+  stroke: #1a73e8;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.service-card__title {
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 0.5rem;
+}
+.service-card__desc {
+  font-size: 0.875rem;
+  color: #6b7280;
+  line-height: 1.65;
+}
+
+.services {
+  padding: 4rem 1.5rem;
+  background-color: #f8faff;
+}
+.services__wrapper {
+  width: 100%;
+  max-width: 1140px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+@media (max-width: 900px) {
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
